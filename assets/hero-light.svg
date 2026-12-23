@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="Strathmore — PhD Researcher at ShanghaiTech University">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#CBD5E1" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glowA" cx="84%" cy="32%" r="38%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="72%" cy="80%" r="36%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="1"/>
+      <stop offset="56%" stop-color="#F8FAFC" stop-opacity="0.92"/>
+      <stop offset="76%" stop-color="#F8FAFC" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="52%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="275" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="276" fill="#F8FAFC"/>
+    <rect width="1200" height="276" fill="url(#dots)"/>
+    <rect width="1200" height="276" fill="url(#glowA)"/>
+    <rect width="1200" height="276" fill="url(#glowB)"/>
+
+    <!-- Molecular crystal lattice motif -->
+    <g><polygon points="977.5,73.0 977.5,99.0 955.0,112.0 932.5,99.0 932.5,73.0 955.0,60.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="1022.5,73.0 1022.5,99.0 1000.0,112.0 977.5,99.0 977.5,73.0 1000.0,60.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="1067.6,73.0 1067.6,99.0 1045.1,112.0 1022.5,99.0 1022.5,73.0 1045.1,60.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="955.0,112.0 955.0,138.0 932.5,151.0 910.0,138.0 910.0,112.0 932.5,99.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="1000.0,112.0 1000.0,138.0 977.5,151.0 955.0,138.0 955.0,112.0 977.5,99.0" fill="#0284C7" fill-opacity="0.08" stroke="#0284C7" stroke-width="1.45" stroke-opacity="0.72"/><line x1="993.7" y1="115.6" x2="993.7" y2="134.4" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.55"/><line x1="977.5" y1="143.7" x2="961.3" y2="134.4" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.55"/><line x1="961.3" y1="115.6" x2="977.5" y2="106.3" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.55"/><polygon points="1045.1,112.0 1045.1,138.0 1022.5,151.0 1000.0,138.0 1000.0,112.0 1022.5,99.0" fill="#6366F1" fill-opacity="0.08" stroke="#6366F1" stroke-width="1.45" stroke-opacity="0.72"/><line x1="1038.8" y1="115.6" x2="1038.8" y2="134.4" stroke="#6366F1" stroke-width="1.2" stroke-opacity="0.55"/><line x1="1022.5" y1="143.7" x2="1006.3" y2="134.4" stroke="#6366F1" stroke-width="1.2" stroke-opacity="0.55"/><line x1="1006.3" y1="115.6" x2="1022.5" y2="106.3" stroke="#6366F1" stroke-width="1.2" stroke-opacity="0.55"/><polygon points="1090.1,112.0 1090.1,138.0 1067.6,151.0 1045.1,138.0 1045.1,112.0 1067.6,99.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="977.5,151.0 977.5,177.0 955.0,190.0 932.5,177.0 932.5,151.0 955.0,138.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="1022.5,151.0 1022.5,177.0 1000.0,190.0 977.5,177.0 977.5,151.0 1000.0,138.0" fill="none" fill-opacity="0" stroke="#0284C7" stroke-width="1.45" stroke-opacity="0.72"/><polygon points="1067.6,151.0 1067.6,177.0 1045.1,190.0 1022.5,177.0 1022.5,151.0 1045.1,138.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="1112.6,151.0 1112.6,177.0 1090.1,190.0 1067.6,177.0 1067.6,151.0 1090.1,138.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="1135.1,112.0 1135.1,138.0 1112.6,151.0 1090.1,138.0 1090.1,112.0 1112.6,99.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><polygon points="1112.6,73.0 1112.6,99.0 1090.1,112.0 1067.6,99.0 1067.6,73.0 1090.1,60.0" fill="none" fill-opacity="0" stroke="#94A3B8" stroke-width="1.0" stroke-opacity="0.28"/><line x1="1000.0" y1="112.0" x2="1000.0" y2="138.0" stroke="#059669" stroke-width="2.0" stroke-dasharray="3 3" stroke-opacity="0.85"/><circle cx="1000.0" cy="112.0" r="3.4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.75"/><circle cx="977.5" cy="151.0" r="3.4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.75"/><circle cx="955.0" cy="112.0" r="3.4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.75"/><circle cx="1045.1" cy="138.0" r="3.4" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.75"/><circle cx="1000.0" cy="138.0" r="3.4" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.75"/><circle cx="1022.5" cy="99.0" r="3.4" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.75"/><circle cx="1000.0" cy="138.0" r="3.4" fill="#FFFFFF" stroke="#059669" stroke-width="1.75"/><circle cx="1022.5" cy="177.0" r="3.4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.75"/><circle cx="1012" cy="134" r="108" fill="none" stroke="#0284C7" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.28"/></g>
+
+    <!-- Soft left readability scrim -->
+    <rect width="1200" height="276" fill="url(#fadeLeft)"/>
+
+    <!-- Top hairline accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentBar)" opacity="0.9"/>
+
+    <!-- Eyebrow -->
+    <circle cx="53" cy="54" r="3.5" fill="#059669"/>
+    <text x="65" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#64748B">SHANGHAITECH UNIVERSITY  ·  PHD RESEARCHER</text>
+
+    <!-- Display Name -->
+    <text x="48" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6" fill="#0F172A">Strathmore</text>
+
+    <!-- Subtitle -->
+    <text x="48" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">Building closed-loop chemistry systems where <tspan font-weight="600" fill="#0F172A">robotic wet-lab automation</tspan>, <tspan font-weight="600" fill="#0F172A">in-situ microscopy</tspan>,</text>
+    <text x="48" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#475569">and <tspan font-weight="600" fill="#0F172A">ML / quantum-chemistry models</tspan> inform each other.</text>
+
+    <!-- Pill tags -->
+    <rect x="48" y="208" width="141" height="28" rx="14" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="118.5" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#334155">AI for Chemistry</text><rect x="199" y="208" width="126" height="28" rx="14" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="262.0" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#334155">Lab Automation</text><rect x="335" y="208" width="105" height="28" rx="14" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/><text x="387.5" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#334155">Causal × QC</text><rect x="450" y="208" width="83" height="28" rx="14" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/><text x="491.5" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#4338CA">JACS ’25</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="275" rx="16" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+</svg>
